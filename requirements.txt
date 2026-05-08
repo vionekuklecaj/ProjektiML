@@ -1,0 +1,8 @@
+torch
+torchvision
+streamlit
+matplotlib
+numpy
+Pillow
+scikit-learn
+gdown
